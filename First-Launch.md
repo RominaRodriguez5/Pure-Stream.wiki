@@ -1,5 +1,3 @@
-# First Launch
-
 When you open **PureStream** for the first time, the application will guide you through a simple and intuitive startup process.
 
 ## What Happens on First Launch
