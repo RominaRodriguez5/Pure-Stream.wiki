@@ -1,5 +1,3 @@
-# Installation
-
 ## Installation of the Application
 
 ### Step 1 → Clone the repository
