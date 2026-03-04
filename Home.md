@@ -8,11 +8,11 @@
 
 ## Table of Contents
 
-1. [Introduction](#Introduction)  
-2. [System Requirements](#system-requirements)  
-3. [Installation](#installation)  
-4. [First Launch](#first-launch)  
-5. [Interfaces](#interfaces)  
-6. [Error Messages and Troubleshooting](#error-messages-and-troubleshooting)  
-7. [Support and Contact](#support-and-contact)  
+1. [Introduction](Introduction)  
+2. [System Requirements](System-requirements)  
+3. [Installation](Installation)  
+4. [First Launch](First-launch)  
+5. [Interfaces](Interfaces)  
+6. [Error Messages and Troubleshooting](Error-messages-and-troubleshooting)  
+7. [Support and Contact](Support-and-contact)  
 
