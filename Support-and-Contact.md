@@ -1,4 +1,3 @@
-# Support & Contact
 
 If you encounter issues with the application or need help, follow these steps:
 
