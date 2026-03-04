@@ -1,4 +1,3 @@
-## System Requirements
 
 To ensure proper operation of PureStream, the following system requirements must be met. The application is designed to be lightweight and compatible with most systems.
 
