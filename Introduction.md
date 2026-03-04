@@ -1,6 +1,4 @@
 
-## Introduction
-
 PureStream is a Java Swing–based desktop application designed to provide users with an easy, ad-free solution for downloading, converting, and managing multimedia content through a modern and intuitive graphical interface.
 
 The application integrates powerful command-line tools such as **yt-dlp** for downloading online media and **FFmpeg** for post-processing and format conversion, while completely hiding their complexity behind a user-friendly desktop interface. This allows users to perform advanced multimedia tasks without requiring technical knowledge of terminal commands.
