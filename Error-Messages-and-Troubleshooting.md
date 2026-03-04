@@ -1,4 +1,3 @@
-# Error Messages & Troubleshooting
 
 ## How Errors Are Communicated
 
