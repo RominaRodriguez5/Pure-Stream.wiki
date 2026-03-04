@@ -13,6 +13,6 @@
 3. [Installation](Installation)  
 4. [First Launch](First-launch)  
 5. [Interfaces](Interfaces)  
-6. [Error Messages & Troubleshooting](Error-messages--troubleshooting)  
+6. [Error Messages & Troubleshooting](Error-Messages--Troubleshooting)  
 7. [Support & Contact](Support--contact)  
 
