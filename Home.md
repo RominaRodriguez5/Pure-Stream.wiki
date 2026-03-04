@@ -8,7 +8,7 @@
 
 ## Table of Contents
 
-1. [Introduction](introduction)  
+1. [Introduction](Introduction)  
 2. [System Requirements](#system-requirements)  
 3. [Installation](#installation)  
 4. [First Launch](#first-launch)  
